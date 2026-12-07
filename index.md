@@ -4,9 +4,9 @@ title: Way Out Privacy Policy
 
 # Way Out 개인정보 처리방침 / Privacy Policy
 
-시행일 / Effective date: 2026-12-07
-개발사 / Developer: TenDuck Games
-문의 / Contact: tenduckgames@gmail.com
+- 시행일 / Effective date: 2026-12-07
+- 개발사 / Developer: TenDuck Games
+- 문의 / Contact: tenduckgames@gmail.com
 
 ---
 
